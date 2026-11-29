@@ -37,11 +37,12 @@ struct Engineer {
 </p>
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>More projects (5)</b></summary>
 <br>
 
 | Project | What it does | Key technologies |
 |---|---|---|
+| **[IoT Mini-Projects](https://github.com/rvigneshram21-glitch/iot-mini-projects)** | 7 ESP32 / Arduino builds: multi-sensor safety alerts, water-quality monitor, smart dustbin, door lock, LoRa link, GPS tracker and an optics lab tool | ESP32, ESP32-S3, Blynk IoT, LoRa, sensors |
 | **LoRa Smart Irrigation** | Low-power field nodes report soil and rain conditions over LoRa and control solenoid valves | LoRa SX1278, STM32, Embedded C |
 | **Crop Disease Risk Prediction** | Web app that estimates crop-disease risk for any location from live weather data, shown on a map | Python, scikit-learn (Random Forest), Flask, Open-Meteo API, Leaflet |
 | **Landslide Early-Warning System** | Sensor network that monitors ground and weather conditions and raises early warnings | IoT, environmental sensors, wireless communication |
