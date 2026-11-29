@@ -20,12 +20,13 @@ I design hardware–software systems that sense the physical world and make deci
 
 ```cpp
 struct Engineer {
-  const char* name        = "R. Vignesh";
-  const char* education   = "B.E. ECE, KPR Institute of Engineering and Technology (2024-2028)";
-  const char* focus[3]    = { "Embedded firmware", "IoT systems", "TinyML / Edge AI" };
-  const char* building    = "CropShield AI - offline crop intelligence on ESP32-S3 and RISC-V";
-  const char* learning[4] = { "STM32", "RISC-V architecture", "Industrial IoT", "DSA" };
-  const char* lookingFor  = "Internships in embedded systems, firmware and IoT";
+  const char* name     = "R. Vignesh";
+  const char* degree   = "B.E. Electronics & Communication (2024-28)";
+  const char* college  = "KPR Institute of Engineering and Technology";
+  const char* focus[3] = { "Embedded firmware", "IoT", "TinyML" };
+  const char* building = "CropShield AI";
+  const char* learning = "STM32, RISC-V, Industrial IoT";
+  const char* seeking  = "Embedded / IoT internships";
 };
 ```
 
@@ -80,7 +81,7 @@ struct Engineer {
 
 ## Experience & achievements
 
-| | |
+| Milestone | Details |
 |---|---|
 | 💼 **IoT Intern**, Innov8 Edutech Solutions, Coimbatore | Dec 2025 – Jan 2026 · microcontroller programming, sensor interfacing, end-to-end IoT apps |
 | 🥇 **1st Prize**, Script Hack | Hackathon winner |
