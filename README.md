@@ -44,7 +44,7 @@ ESP32-S3 condition monitor that fuses vibration, sound, motor current and temper
 
 | Project | What it does | Key technologies |
 |---|---|---|
-| **CropShield AI** *(in progress)* | Portable, offline-first soil-intelligence system giving zone-wise soil readings and insights to farmers | VEGA ARIES V2 (RISC-V), NPK sensor, RS485 / Modbus RTU |
+| **CropShield AI** *(in progress)* | Offline crop-intelligence system for farmers. **v1:** TinyML irrigation controller that classifies crop condition from 6 sensor features and safely gates the pump. **v2:** zone-wise soil-nutrient monitoring | **v1:** ESP32-S3, Edge Impulse, scikit-learn, LoRa SX1278, TFT touch UI · **v2:** VEGA ARIES V2 (RISC-V), NPK sensor, RS485 / Modbus RTU |
 | **LoRa Smart Irrigation** | Low-power field nodes report soil and rain conditions over LoRa and control solenoid valves | LoRa SX1278, STM32, Embedded C |
 | **Crop Disease Risk Prediction** | Web app that estimates crop-disease risk for any location from live weather data, shown on a map | Python, scikit-learn (Random Forest), Flask, Open-Meteo API, Leaflet |
 | **Landslide Early-Warning System** | Sensor network that monitors ground and weather conditions and raises early warnings | IoT, environmental sensors, wireless communication |
