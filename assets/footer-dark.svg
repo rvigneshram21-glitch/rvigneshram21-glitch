@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Build. Experiment. Innovate. Learn.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#101c2e"/></linearGradient>
+<linearGradient id="wf" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="wm"><rect width="1200" height="130" fill="url(#wf)"/></mask>
+<clipPath id="clip"><rect width="1200" height="130" rx="16"/></clipPath>
+</defs>
+<style>.t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.w1{animation:w1 4s linear infinite}@keyframes w1{to{transform:translateX(-120px)}}
+.w2{animation:w2 7s linear infinite}@keyframes w2{to{transform:translateX(-240px)}}
+.s{animation:s 8s ease-in-out infinite}.s2{animation-delay:2s}.s3{animation-delay:4s}.s4{animation-delay:6s}
+@keyframes s{0%,100%{fill:#e6edf3}12%{fill:#22d3ee}25%{fill:#e6edf3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="130" fill="url(#bg)"/>
+<g mask="url(#wm)">
+<path class="w1" d="M0 96 Q30.0 80 60.0 96 T120.0 96 T180.0 96 T240.0 96 T300.0 96 T360.0 96 T420.0 96 T480.0 96 T540.0 96 T600.0 96 T660.0 96 T720.0 96 T780.0 96 T840.0 96 T900.0 96 T960.0 96 T1020.0 96 T1080.0 96 T1140.0 96 T1200.0 96 T1260.0 96 T1320.0 96 T1380.0 96 T1440.0 96" fill="none" stroke="#22d3ee" stroke-width="2" opacity=".6"/>
+<path class="w2" d="M0 96 Q60.0 70 120.0 96 T240.0 96 T360.0 96 T480.0 96 T600.0 96 T720.0 96 T840.0 96 T960.0 96 T1080.0 96 T1200.0 96 T1320.0 96 T1440.0 96 T1560.0 96" fill="none" stroke="#a78bfa" stroke-width="1.5" opacity=".4"/>
+</g>
+<text class="t" x="600" y="58" font-size="30" font-weight="800" text-anchor="middle" fill="#e6edf3" letter-spacing="1"><tspan class="s">Build.</tspan>  <tspan class="s s2">Experiment.</tspan>  <tspan class="s s3">Innovate.</tspan>  <tspan class="s s4">Learn.</tspan></text>
+</g>
+</svg>

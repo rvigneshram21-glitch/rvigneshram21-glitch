@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="CropShield AI: Offline crop intelligence for farmers">
+<style>.t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.arc{opacity:0;animation:arc 2.4s ease-out infinite}.a2{animation-delay:.4s}.a3{animation-delay:.8s}
+@keyframes arc{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+.dot{animation:dot 2.4s ease-in-out infinite}@keyframes dot{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(96px);opacity:0}}
+.led{animation:led 1.2s steps(1) infinite}@keyframes led{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="cc"><rect x="1" y="1" width="598" height="338" rx="16"/></clipPath>
+<rect x="1" y="1" width="598" height="338" rx="16" fill="#0d1117"/>
+<rect x="1" y="1" width="598" height="5" fill="#22d3ee" opacity=".9" clip-path="url(#cc)"/>
+<rect x="1" y="1" width="598" height="338" rx="16" fill="none" stroke="#30363d" stroke-width="2"/>
+<text class="m" x="28" y="44" font-size="14" font-weight="700" letter-spacing="1.5" fill="#fbbf24">IN PROGRESS</text>
+<text class="t" x="28" y="88" font-size="34" font-weight="800" fill="#e6edf3">CropShield AI</text>
+<text class="t" x="28" y="120" font-size="18" fill="#8b949e">Offline crop intelligence for farmers</text>
+<rect x="410" y="70" width="44" height="44" rx="8" fill="#0f2236" stroke="#34d399" stroke-width="2"/><path d="M432 70 V52" stroke="#34d399" stroke-width="2"/><circle cx="432" cy="50" r="3" fill="#34d399"/><circle class="led" cx="432" cy="92" r="5" fill="#34d399"/><text class="m" x="432" y="134" font-size="11" text-anchor="middle" fill="#8b949e">FIELD</text><rect x="534" y="70" width="44" height="44" rx="8" fill="#0f2236" stroke="#34d399" stroke-width="2"/><path d="M556 70 V52" stroke="#34d399" stroke-width="2"/><circle cx="556" cy="50" r="3" fill="#34d399"/><circle class="led" cx="556" cy="92" r="5" fill="#34d399"/><text class="m" x="556" y="134" font-size="11" text-anchor="middle" fill="#8b949e">GATEWAY</text><path class="arc a1" d="M468 68 Q484 92 468 116" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/><path class="arc a2" d="M478 64 Q498 92 478 120" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/><path class="arc a3" d="M488 60 Q512 92 488 124" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/><circle class="dot" cx="458" cy="92" r="4" fill="#fbbf24"/><text class="m" x="494" y="44" font-size="12" text-anchor="middle" fill="#8b949e">LoRa 433 MHz</text>
+<text class="t" x="28" y="176" font-size="18.5" fill="#e6edf3"><tspan fill="#22d3ee">▸ </tspan>TinyML crop-condition model with pump safety</text><text class="t" x="28" y="208" font-size="18.5" fill="#e6edf3"><tspan fill="#22d3ee">▸ </tspan>LoRa telemetry from low-power field nodes</text><text class="t" x="28" y="240" font-size="18.5" fill="#e6edf3"><tspan fill="#22d3ee">▸ </tspan>v2: RISC-V soil-nutrient monitoring (NPK)</text>
+<rect x="28" y="284" width="99" height="30" rx="15" fill="#132538"/><text class="m" x="78" y="304" font-size="15" text-anchor="middle" fill="#7dd3fc">ESP32-S3</text><rect x="137.2" y="284" width="137" height="30" rx="15" fill="#132538"/><text class="m" x="206" y="304" font-size="15" text-anchor="middle" fill="#7dd3fc">Edge Impulse</text><rect x="284.0" y="284" width="62" height="30" rx="15" fill="#132538"/><text class="m" x="315" y="304" font-size="15" text-anchor="middle" fill="#7dd3fc">LoRa</text><rect x="355.6" y="284" width="80" height="30" rx="15" fill="#132538"/><text class="m" x="396" y="304" font-size="15" text-anchor="middle" fill="#7dd3fc">RISC-V</text>
+</svg>

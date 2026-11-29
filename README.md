@@ -1,98 +1,97 @@
-<h1 align="center">R. Vignesh</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="R. Vignesh: Embedded Firmware Developer, IoT Systems Engineer, TinyML and Edge AI Builder, PCB and Hardware Designer">
+</picture>
 
 <p align="center">
-  <b>Embedded Systems & IoT Engineer in the making</b><br>
-  B.E. Electronics and Communication Engineering · KPR Institute of Engineering and Technology, Coimbatore
+  <a href="mailto:rvigneshram21@gmail.com"><img src="https://img.shields.io/badge/Email-rvigneshram21%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Coimbatore-India-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Coimbatore, India">
+  <img src="https://img.shields.io/badge/Open_to-Internships-2EA043?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to internships">
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
+## About me
+
+I design hardware–software systems that sense the physical world and make decisions **on the device itself**: microcontroller firmware, sensor networks, long-range wireless links and lightweight machine learning that runs on a microcontroller. Most of my work targets **smart agriculture** and **industrial condition monitoring**.
+
+```cpp
+struct Engineer {
+  const char* name        = "R. Vignesh";
+  const char* education   = "B.E. ECE, KPR Institute of Engineering and Technology (2024-2028)";
+  const char* focus[3]    = { "Embedded firmware", "IoT systems", "TinyML / Edge AI" };
+  const char* building    = "CropShield AI - offline crop intelligence on ESP32-S3 and RISC-V";
+  const char* learning[4] = { "STM32", "RISC-V architecture", "Industrial IoT", "DSA" };
+  const char* lookingFor  = "Internships in embedded systems, firmware and IoT";
+};
+```
+
+## Featured projects
 
 <p align="center">
-  <a href="mailto:rvigneshram21@gmail.com"><img src="https://img.shields.io/badge/Email-rvigneshram21%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Location-Coimbatore%2C%20India-4A5568?style=flat-square&logo=googlemaps&logoColor=white" alt="Location">
-  <img src="https://img.shields.io/badge/Open%20to-Internships-2E7D32?style=flat-square" alt="Open to internships">
+  <a href="https://github.com/rvigneshram21-glitch/aeroshaft">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-aeroshaft-dark.svg">
+      <img src="assets/card-aeroshaft-light.svg" width="49%" alt="AeroShaft: elevator predictive-maintenance monitor on ESP32-S3 with on-device FFT and TinyML">
+    </picture>
+  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-cropshield-dark.svg">
+    <img src="assets/card-cropshield-light.svg" width="49%" alt="CropShield AI: offline crop intelligence with TinyML, LoRa and RISC-V (in progress)">
+  </picture>
 </p>
 
----
-
-## About
-
-I design hardware–software systems that sense the physical world and make decisions on the device: microcontroller firmware, sensor networks, long-range wireless links and lightweight machine learning that runs on a microcontroller. Most of my work targets **smart agriculture** and **industrial condition monitoring**.
-
-- **Focus:** embedded firmware, IoT systems, TinyML / Edge AI
-- **Currently building:** CropShield AI, a soil-intelligence system on a RISC-V board
-- **Currently learning:** STM32, RISC-V architecture, Industrial IoT, data structures and algorithms
-- **Looking for:** internships in embedded systems, firmware or IoT engineering
-
----
-
-## Featured project
-
-### [AeroShaft: Elevator Predictive-Maintenance Monitor](https://github.com/rvigneshram21-glitch/aeroshaft)
-
-ESP32-S3 condition monitor that fuses vibration, sound, motor current and temperature, and runs two tiny neural networks **on the microcontroller** to flag wear before a breakdown.
-
-- On-device FFT acoustics with a 3.7 KB sound classifier: **92.8 % precision / 92.0 % recall** on mechanical sounds (held-out data)
-- Fault classifier with multi-sensor confirmation, time-to-limit forecasts and a fault history in flash
-- Built-in 8-tab web dashboard served by the device; Python pipeline that compares 5–7 ML models and exports the winner as C code
-
-`ESP32-S3` `C++` `PlatformIO` `FFT / DSP` `TinyML` `scikit-learn` `MATLAB`
-
-**[View repository →](https://github.com/rvigneshram21-glitch/aeroshaft)**
-
----
-
-## Other projects
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
 | Project | What it does | Key technologies |
 |---|---|---|
-| **CropShield AI** *(in progress)* | Offline crop-intelligence system for farmers. **v1:** TinyML irrigation controller that classifies crop condition from 6 sensor features and safely gates the pump. **v2:** zone-wise soil-nutrient monitoring | **v1:** ESP32-S3, Edge Impulse, scikit-learn, LoRa SX1278, TFT touch UI · **v2:** VEGA ARIES V2 (RISC-V), NPK sensor, RS485 / Modbus RTU |
 | **LoRa Smart Irrigation** | Low-power field nodes report soil and rain conditions over LoRa and control solenoid valves | LoRa SX1278, STM32, Embedded C |
 | **Crop Disease Risk Prediction** | Web app that estimates crop-disease risk for any location from live weather data, shown on a map | Python, scikit-learn (Random Forest), Flask, Open-Meteo API, Leaflet |
 | **Landslide Early-Warning System** | Sensor network that monitors ground and weather conditions and raises early warnings | IoT, environmental sensors, wireless communication |
-| **Li-Fi Communication** *(academic)* | Data transmission over visible light with LED transmitter and photodetector receiver | Optical communication, analog circuits |
+| **Li-Fi Communication** *(academic)* | Data transmission over visible light with an LED transmitter and photodetector receiver | Optical communication, analog circuits |
 
----
+</details>
 
-## Technical skills
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
+## Tech stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,py,arduino,raspberrypi,tensorflow,sklearn,matlab,flask,html,js,git,github,vscode,linux&perline=8&theme=dark">
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,arduino,raspberrypi,tensorflow,sklearn,matlab,flask,html,js,git,github,vscode,linux&perline=8&theme=light" alt="C, C++, Python, Arduino, Raspberry Pi, TensorFlow, scikit-learn, MATLAB, Flask, HTML, JavaScript, Git, GitHub, VS Code, Linux">
+  </picture>
+</p>
 
 | Area | Skills |
 |---|---|
-| **Languages** | C, Embedded C, C++, Python, Verilog HDL, Java |
 | **Microcontrollers** | ESP32 / ESP32-S3, Arduino, Raspberry Pi, STM32, RISC-V (VEGA ARIES), Seeed XIAO |
 | **Protocols & IoT** | UART, I²C, SPI, RS485 / Modbus RTU, LoRa, ESP-NOW, MQTT, BLE, Wi-Fi, Blynk |
 | **Signal processing & ML** | FFT / DSP, TinyML, Edge Impulse, TensorFlow, scikit-learn |
-| **Tools** | PlatformIO, Arduino IDE, VS Code, KiCad, EasyEDA, Vivado, MATLAB, Git |
+| **Hardware & tools** | KiCad, EasyEDA, PlatformIO, Vivado, Verilog HDL, MATLAB |
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32">
-  <img src="https://img.shields.io/badge/RISC--V-283272?style=flat-square&logo=riscv&logoColor=white" alt="RISC-V">
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO">
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>
+## Experience & achievements
 
----
+| | |
+|---|---|
+| 💼 **IoT Intern**, Innov8 Edutech Solutions, Coimbatore | Dec 2025 – Jan 2026 · microcontroller programming, sensor interfacing, end-to-end IoT apps |
+| 🥇 **1st Prize**, Script Hack | Hackathon winner |
+| 🏅 **Special Category Award** | Project recognition |
+| 🚀 **Innovosence** | Project selected for panel review and technical evaluation |
+| 🛰️ **DRDO** | Technical visit |
+| 🎓 **B.E. Electronics & Communication Engineering** | KPR Institute of Engineering and Technology · 2024 – 2028 · CGPA 8.26 / 10 (up to 4th semester) |
 
-## Experience
+<br>
 
-**IoT Intern** · Innov8 Edutech Solutions, Coimbatore · *Dec 2025 – Jan 2026*
-Microcontroller programming, sensor interfacing and end-to-end IoT application development.
-
-## Achievements
-
-- **1st Prize**, Script Hack
-- **Special Category Award**
-- Project selected for panel review and technical evaluation at **Innovosence**
-- Technical visit to **DRDO**
-
-## Education
-
-**B.E. Electronics and Communication Engineering** · KPR Institute of Engineering and Technology, Coimbatore
-*2024 – 2028 · CGPA 8.26 / 10 (up to 4th semester)*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Build. Experiment. Innovate. Learn.">
+</picture>

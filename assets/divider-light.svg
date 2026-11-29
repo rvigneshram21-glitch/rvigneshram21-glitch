@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="img" aria-label="divider">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<style>.p{stroke-dasharray:140 860;stroke-dashoffset:1000;animation:f 4.5s linear infinite}@keyframes f{to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M12 12 H1188" stroke="#d0d7de" stroke-width="1.5"/>
+<path class="p" pathLength="1000" d="M12 12 H1188" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="12" cy="12" r="4" fill="#0891b2"/><circle cx="1188" cy="12" r="4" fill="#7c3aed"/>
+</svg>
