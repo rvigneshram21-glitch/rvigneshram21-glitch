@@ -79,7 +79,7 @@ struct Engineer {
 | 🏅 **Special Category Award** | Project recognition |
 | 🚀 **Innovosence** | Project selected for panel review and technical evaluation |
 | 🛰️ **DRDO** | Technical visit |
-| 🎓 **B.E. Electronics & Communication Engineering** | KPR Institute of Engineering and Technology · 2024 – 2028 · CGPA 8.16 / 10 (up to 4th semester) |
+| 🎓 **B.E. Electronics & Communication Engineering** | KPR Institute of Engineering and Technology · 2024 – 2028 · CGPA 8.16 / 10 (up to 5th semester) |
 
 <br>
 
