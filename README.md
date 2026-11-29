@@ -33,12 +33,7 @@ struct Engineer {
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/rvigneshram21-glitch/aeroshaft">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-aeroshaft-dark.svg">
-      <img src="assets/card-aeroshaft-light.svg" width="49%" alt="AeroShaft: elevator predictive-maintenance monitor on ESP32-S3 with on-device FFT and TinyML">
-    </picture>
-  </a>
+  <a href="https://github.com/rvigneshram21-glitch/aeroshaft"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeroshaft-dark.svg"><img src="assets/card-aeroshaft-light.svg" width="49%" alt="AeroShaft: elevator predictive-maintenance monitor on ESP32-S3 with on-device FFT and TinyML"></picture></a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-cropshield-dark.svg">
     <img src="assets/card-cropshield-light.svg" width="49%" alt="CropShield AI: offline crop intelligence with TinyML, LoRa and RISC-V (in progress)">
