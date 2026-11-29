@@ -4,10 +4,16 @@
 </picture>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/vignesh-r-a13139327"><img src="https://img.shields.io/badge/LinkedIn-Vignesh_R-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:rvigneshram21@gmail.com"><img src="https://img.shields.io/badge/Email-rvigneshram21%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Coimbatore-India-0891B2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Coimbatore, India">
   <img src="https://img.shields.io/badge/Open_to-Internships-2EA043?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to internships">
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kpi-dark.svg">
+  <img src="assets/kpi-light.svg" width="100%" alt="15+ sensors interfaced · 2 neural networks on a microcontroller · 92.8% fault-sound precision · 1st Prize at Script Hack">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
@@ -34,15 +40,16 @@ struct Engineer {
 <p align="center">
   <a href="https://github.com/rvigneshram21-glitch/aeroshaft"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeroshaft-dark.svg"><img src="assets/card-aeroshaft-light.svg" width="49%" alt="AeroShaft: elevator predictive-maintenance monitor on ESP32-S3 with on-device FFT and TinyML"></picture></a>
   <a href="https://github.com/rvigneshram21-glitch/cropshield-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cropshield-dark.svg"><img src="assets/card-cropshield-light.svg" width="49%" alt="CropShield AI: offline crop intelligence with TinyML, LoRa and RISC-V"></picture></a>
+  <a href="https://github.com/rvigneshram21-glitch/iot-mini-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-iot-dark.svg"><img src="assets/card-iot-light.svg" width="49%" alt="IoT Mini-Projects: 7 open-source ESP32 and Arduino sensor builds"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-recognition-dark.svg"><img src="assets/card-recognition-light.svg" width="49%" alt="Recognition: 1st Prize at Script Hack, Special Category Award, Innovosence panel review"></picture>
 </p>
 
 <details>
-<summary><b>More projects (5)</b></summary>
+<summary><b>More projects (4)</b></summary>
 <br>
 
 | Project | What it does | Key technologies |
 |---|---|---|
-| **[IoT Mini-Projects](https://github.com/rvigneshram21-glitch/iot-mini-projects)** | 7 ESP32 / Arduino builds: multi-sensor safety alerts, water-quality monitor, smart dustbin, door lock, LoRa link, GPS tracker and an optics lab tool | ESP32, ESP32-S3, Blynk IoT, LoRa, sensors |
 | **LoRa Smart Irrigation** | Low-power field nodes report soil and rain conditions over LoRa and control solenoid valves | LoRa SX1278, STM32, Embedded C |
 | **Crop Disease Risk Prediction** | Web app that estimates crop-disease risk for any location from live weather data, shown on a map | Python, scikit-learn (Random Forest), Flask, Open-Meteo API, Leaflet |
 | **Landslide Early-Warning System** | Sensor network that monitors ground and weather conditions and raises early warnings | IoT, environmental sensors, wireless communication |
@@ -81,6 +88,17 @@ struct Engineer {
 | 🚀 **Innovosence** | Project selected for panel review and technical evaluation |
 | 🛰️ **DRDO** | Technical visit |
 | 🎓 **B.E. Electronics & Communication Engineering** | KPR Institute of Engineering and Technology · 2024 – 2028 · CGPA 8.16 / 10 (up to 4th semester) |
+
+<br>
+
+## Let's connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vignesh-r-a13139327"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+  <a href="mailto:rvigneshram21@gmail.com"><img src="https://img.shields.io/badge/Say_hello-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+</p>
+
+<p align="center"><i>Open to internships and collaborations in embedded systems, firmware and IoT.</i></p>
 
 <br>
 

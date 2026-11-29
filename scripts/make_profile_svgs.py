@@ -151,6 +151,9 @@ def card(t, label, label_col, title, subtitle, bullets, tag_list, viz):
 @keyframes arc{{0%{{opacity:0}}25%{{opacity:1}}100%{{opacity:0}}}}
 .dot{{animation:dot 2.4s ease-in-out infinite}}@keyframes dot{{0%{{transform:translateX(0);opacity:0}}15%{{opacity:1}}85%{{opacity:1}}100%{{transform:translateX(96px);opacity:0}}}}
 .led{{animation:led 1.2s steps(1) infinite}}@keyframes led{{50%{{opacity:.2}}}}
+.rise{{animation:rise 2.2s ease-in infinite}}@keyframes rise{{0%{{transform:translateY(0);opacity:0}}15%{{opacity:1}}80%{{opacity:1}}100%{{transform:translateY(-38px);opacity:0}}}}
+.tw{{transform-box:fill-box;transform-origin:center;animation:tw 2s ease-in-out infinite}}@keyframes tw{{0%,100%{{transform:scale(.4);opacity:.2}}50%{{transform:scale(1);opacity:1}}}}
+.halo{{animation:halo 2.6s ease-in-out infinite}}@keyframes halo{{50%{{opacity:.15}}}}
 {REDUCED}</style>
 <clipPath id="cc"><rect x="1" y="1" width="598" height="338" rx="16"/></clipPath>
 <rect x="1" y="1" width="598" height="338" rx="16" fill="{c["card"]}"/>
@@ -192,6 +195,63 @@ def lora_viz(c):
             f'<text class="m" x="494" y="44" font-size="12" text-anchor="middle" fill="{c["muted"]}">LoRa 433 MHz</text>')
 
 
+def iot_viz(c):
+    xs = [432, 470, 518, 556]
+    out = [f'<circle cx="480" cy="58" r="14" fill="{c["chip"]}" stroke="{c["acc"]}" stroke-width="2"/>',
+           f'<circle cx="500" cy="50" r="18" fill="{c["chip"]}" stroke="{c["acc"]}" stroke-width="2"/>',
+           f'<circle cx="521" cy="60" r="12" fill="{c["chip"]}" stroke="{c["acc"]}" stroke-width="2"/>',
+           f'<rect x="468" y="56" width="64" height="17" rx="8" fill="{c["chip"]}"/>',
+           f'<path d="M468 73 H532" stroke="{c["acc"]}" stroke-width="2" stroke-linecap="round"/>',
+           f'<text class="m" x="500" y="67" font-size="10" font-weight="700" text-anchor="middle" fill="{c["acc"]}">CLOUD</text>']
+    for i, x in enumerate(xs):
+        out.append(f'<path d="M{x} 112 L500 78" stroke="{c["border"]}" stroke-width="1.5" stroke-dasharray="3 4"/>')
+        out.append(f'<rect x="{x - 9}" y="112" width="18" height="18" rx="4" fill="{c["chip"]}" stroke="{c["grn"]}" stroke-width="2"/>')
+        out.append(f'<circle class="led" cx="{x}" cy="121" r="3.5" fill="{c["grn"]}" style="animation-delay:{i * 0.3:.1f}s"/>')
+        dx = (500 - x) * 0.85
+        out.append(f'<circle cx="{x + dx * 0.15:.0f}" cy="106" r="3.5" fill="{c["amb"]}" class="rise" '
+                   f'style="animation-delay:{i * 0.55:.2f}s;transform-box:view-box"/>')
+    out.append(f'<text class="m" x="574" y="148" font-size="11" text-anchor="end" fill="{c["muted"]}">sensors → cloud</text>')
+    return "".join(out)
+
+
+def trophy_viz(c):
+    a = c["amb"]
+    out = [f'<circle class="halo" cx="496" cy="76" r="44" fill="{a}" opacity=".18"/>',
+           f'<path d="M474 44 H518 V64 Q518 88 496 90 Q474 88 474 64 Z" fill="{a}"/>',
+           f'<path d="M474 50 H462 Q458 70 476 74" fill="none" stroke="{a}" stroke-width="4" stroke-linecap="round"/>',
+           f'<path d="M518 50 H530 Q534 70 516 74" fill="none" stroke="{a}" stroke-width="4" stroke-linecap="round"/>',
+           f'<rect x="491" y="90" width="10" height="12" fill="{a}"/>',
+           f'<rect x="478" y="102" width="36" height="9" rx="2" fill="{a}"/>',
+           f'<text class="t" x="496" y="74" font-size="20" font-weight="800" text-anchor="middle" fill="{c["card"]}">1</text>']
+    for i, (x, y, r) in enumerate([(448, 52, 7), (548, 46, 6), (544, 104, 5), (452, 104, 5), (560, 76, 4)]):
+        out.append(f'<path class="tw" style="animation-delay:{i * 0.4:.1f}s" '
+                   f'd="M{x} {y - r} L{x + r * .3:.1f} {y - r * .3:.1f} L{x + r} {y} L{x + r * .3:.1f} {y + r * .3:.1f} '
+                   f'L{x} {y + r} L{x - r * .3:.1f} {y + r * .3:.1f} L{x - r} {y} L{x - r * .3:.1f} {y - r * .3:.1f} Z" fill="{a}"/>')
+    return "".join(out)
+
+
+def kpi(t):
+    c = THEMES[t]
+    tiles = [("15+", "sensors interfaced"), ("2", "neural networks on an MCU"),
+             ("92.8%", "fault-sound precision"), ("1st", "Prize · Script Hack")]
+    out = []
+    for i, (v, lab) in enumerate(tiles):
+        x = 8 + i * 298
+        out.append(f'<rect x="{x}" y="8" width="286" height="124" rx="14" fill="{c["card"]}" stroke="{c["border"]}" stroke-width="2"/>')
+        out.append(f'<text class="t" x="{x + 26}" y="70" font-size="46" font-weight="800" fill="url(#kg)">{v}</text>')
+        out.append(f'<text class="t" x="{x + 26}" y="100" font-size="17" fill="{c["muted"]}">{lab}</text>')
+        out.append(f'<rect x="{x + 26}" y="112" width="234" height="4" rx="2" fill="{c["border"]}"/>')
+        out.append(f'<rect class="glint" x="{x + 26}" y="112" width="60" height="4" rx="2" fill="url(#kg)" '
+                   f'style="animation-delay:{i * 0.6:.1f}s"/>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="15+ sensors interfaced, 2 neural networks on a microcontroller, 92.8% fault-sound precision, 1st Prize at Script Hack">
+<defs><linearGradient id="kg" x1="0" x2="1"><stop offset="0" stop-color="{c["acc"]}"/><stop offset="1" stop-color="{c["vio"]}"/></linearGradient>
+<clipPath id="kc"><rect width="1200" height="140"/></clipPath></defs>
+<style>.t{{{FONT}}}.glint{{animation:glint 3.2s ease-in-out infinite}}@keyframes glint{{0%{{transform:translateX(0)}}50%{{transform:translateX(174px)}}100%{{transform:translateX(0)}}}}{REDUCED}</style>
+<g clip-path="url(#kc)">{"".join(out)}</g>
+</svg>
+'''
+
+
 CARDS = {
     "card-aeroshaft": dict(label="FEATURED · OPEN SOURCE", label_col=lambda c: c["grn"], title="AeroShaft",
                            subtitle="Elevator predictive-maintenance monitor",
@@ -205,6 +265,18 @@ CARDS = {
                                      "LoRa telemetry from low-power field nodes",
                                      "v2: RISC-V soil-nutrient monitoring (NPK)"],
                             tag_list=["ESP32-S3", "Edge Impulse", "LoRa", "RISC-V"], viz=lora_viz),
+    "card-iot": dict(label="OPEN SOURCE · 7 PROJECTS", label_col=lambda c: c["grn"], title="IoT Mini-Projects",
+                     subtitle="ESP32 / Arduino sensor builds",
+                     bullets=["Multi-sensor safety alerts with Blynk push",
+                              "Water-quality scoring from TDS &amp; temperature",
+                              "LoRa link, GPS tracker, smart dustbin &amp; more"],
+                     tag_list=["ESP32", "ESP32-S3", "Blynk", "LoRa"], viz=iot_viz),
+    "card-recognition": dict(label="HIGHLIGHTS", label_col=lambda c: c["amb"], title="Recognition",
+                             subtitle="Hackathons, awards &amp; internship",
+                             bullets=["1st Prize, Script Hack",
+                                      "Special Category Award",
+                                      "Innovosence: project panel review"],
+                             tag_list=["Hackathons", "IoT Internship", "DRDO visit"], viz=trophy_viz),
 }
 
 
@@ -239,6 +311,7 @@ for t in THEMES:
     (OUT / f"header-{t}.svg").write_text(header(t), encoding="utf-8")
     (OUT / f"divider-{t}.svg").write_text(divider(t), encoding="utf-8")
     (OUT / f"footer-{t}.svg").write_text(footer(t), encoding="utf-8")
+    (OUT / f"kpi-{t}.svg").write_text(kpi(t), encoding="utf-8")
     for name, spec in CARDS.items():
         (OUT / f"{name}-{t}.svg").write_text(card(t, **spec), encoding="utf-8")
 print("\n".join(sorted(p.name for p in OUT.glob("*.svg"))))

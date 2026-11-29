@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="Recognition: Hackathons, awards &amp; internship">
+<style>.t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.arc{opacity:0;animation:arc 2.4s ease-out infinite}.a2{animation-delay:.4s}.a3{animation-delay:.8s}
+@keyframes arc{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+.dot{animation:dot 2.4s ease-in-out infinite}@keyframes dot{0%{transform:translateX(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateX(96px);opacity:0}}
+.led{animation:led 1.2s steps(1) infinite}@keyframes led{50%{opacity:.2}}
+.rise{animation:rise 2.2s ease-in infinite}@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translateY(-38px);opacity:0}}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2s ease-in-out infinite}@keyframes tw{0%,100%{transform:scale(.4);opacity:.2}50%{transform:scale(1);opacity:1}}
+.halo{animation:halo 2.6s ease-in-out infinite}@keyframes halo{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="cc"><rect x="1" y="1" width="598" height="338" rx="16"/></clipPath>
+<rect x="1" y="1" width="598" height="338" rx="16" fill="#0d1117"/>
+<rect x="1" y="1" width="598" height="5" fill="#22d3ee" opacity=".9" clip-path="url(#cc)"/>
+<rect x="1" y="1" width="598" height="338" rx="16" fill="none" stroke="#30363d" stroke-width="2"/>
+<text class="m" x="28" y="44" font-size="14" font-weight="700" letter-spacing="1.5" fill="#fbbf24">HIGHLIGHTS</text>
+<text class="t" x="28" y="88" font-size="34" font-weight="800" fill="#e6edf3">Recognition</text>
+<text class="t" x="28" y="120" font-size="18" fill="#8b949e">Hackathons, awards &amp; internship</text>
+<circle class="halo" cx="496" cy="76" r="44" fill="#fbbf24" opacity=".18"/><path d="M474 44 H518 V64 Q518 88 496 90 Q474 88 474 64 Z" fill="#fbbf24"/><path d="M474 50 H462 Q458 70 476 74" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/><path d="M518 50 H530 Q534 70 516 74" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/><rect x="491" y="90" width="10" height="12" fill="#fbbf24"/><rect x="478" y="102" width="36" height="9" rx="2" fill="#fbbf24"/><text class="t" x="496" y="74" font-size="20" font-weight="800" text-anchor="middle" fill="#0d1117">1</text><path class="tw" style="animation-delay:0.0s" d="M448 45 L450.1 49.9 L455 52 L450.1 54.1 L448 59 L445.9 54.1 L441 52 L445.9 49.9 Z" fill="#fbbf24"/><path class="tw" style="animation-delay:0.4s" d="M548 40 L549.8 44.2 L554 46 L549.8 47.8 L548 52 L546.2 47.8 L542 46 L546.2 44.2 Z" fill="#fbbf24"/><path class="tw" style="animation-delay:0.8s" d="M544 99 L545.5 102.5 L549 104 L545.5 105.5 L544 109 L542.5 105.5 L539 104 L542.5 102.5 Z" fill="#fbbf24"/><path class="tw" style="animation-delay:1.2s" d="M452 99 L453.5 102.5 L457 104 L453.5 105.5 L452 109 L450.5 105.5 L447 104 L450.5 102.5 Z" fill="#fbbf24"/><path class="tw" style="animation-delay:1.6s" d="M560 72 L561.2 74.8 L564 76 L561.2 77.2 L560 80 L558.8 77.2 L556 76 L558.8 74.8 Z" fill="#fbbf24"/>
+<text class="t" x="28" y="176" font-size="18.5" fill="#e6edf3"><tspan fill="#22d3ee">▸ </tspan>1st Prize, Script Hack</text><text class="t" x="28" y="208" font-size="18.5" fill="#e6edf3"><tspan fill="#22d3ee">▸ </tspan>Special Category Award</text><text class="t" x="28" y="240" font-size="18.5" fill="#e6edf3"><tspan fill="#22d3ee">▸ </tspan>Innovosence: project panel review</text>
+<rect x="28" y="284" width="118" height="30" rx="15" fill="#132538"/><text class="m" x="87" y="304" font-size="15" text-anchor="middle" fill="#7dd3fc">Hackathons</text><rect x="156.0" y="284" width="156" height="30" rx="15" fill="#132538"/><text class="m" x="234" y="304" font-size="15" text-anchor="middle" fill="#7dd3fc">IoT Internship</text><rect x="321.6" y="284" width="118" height="30" rx="15" fill="#132538"/><text class="m" x="381" y="304" font-size="15" text-anchor="middle" fill="#7dd3fc">DRDO visit</text>
+</svg>
