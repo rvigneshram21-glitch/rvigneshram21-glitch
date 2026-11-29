@@ -24,7 +24,6 @@ struct Engineer {
   const char* degree   = "B.E. Electronics & Communication (2024-28)";
   const char* college  = "KPR Institute of Engineering and Technology";
   const char* focus[3] = { "Embedded firmware", "IoT", "TinyML" };
-  const char* building = "CropShield AI";
   const char* learning = "STM32, RISC-V, Industrial IoT";
   const char* seeking  = "Embedded / IoT internships";
 };
@@ -36,7 +35,7 @@ struct Engineer {
   <a href="https://github.com/rvigneshram21-glitch/aeroshaft"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeroshaft-dark.svg"><img src="assets/card-aeroshaft-light.svg" width="49%" alt="AeroShaft: elevator predictive-maintenance monitor on ESP32-S3 with on-device FFT and TinyML"></picture></a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-cropshield-dark.svg">
-    <img src="assets/card-cropshield-light.svg" width="49%" alt="CropShield AI: offline crop intelligence with TinyML, LoRa and RISC-V (in progress)">
+    <img src="assets/card-cropshield-light.svg" width="49%" alt="CropShield AI: offline crop intelligence with TinyML, LoRa and RISC-V">
   </picture>
 </p>
 
@@ -83,7 +82,7 @@ struct Engineer {
 | 🏅 **Special Category Award** | Project recognition |
 | 🚀 **Innovosence** | Project selected for panel review and technical evaluation |
 | 🛰️ **DRDO** | Technical visit |
-| 🎓 **B.E. Electronics & Communication Engineering** | KPR Institute of Engineering and Technology · 2024 – 2028 · CGPA 8.26 / 10 (up to 4th semester) |
+| 🎓 **B.E. Electronics & Communication Engineering** | KPR Institute of Engineering and Technology · 2024 – 2028 · CGPA 8.16 / 10 (up to 4th semester) |
 
 <br>
 

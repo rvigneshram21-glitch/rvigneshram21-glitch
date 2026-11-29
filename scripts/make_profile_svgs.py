@@ -199,7 +199,7 @@ CARDS = {
                                     "Two tiny neural networks running on the MCU",
                                     "92.8 % precision on mechanical-sound detection"],
                            tag_list=["ESP32-S3", "C++", "FFT", "TinyML"], viz=fft_viz),
-    "card-cropshield": dict(label="IN PROGRESS", label_col=lambda c: c["amb"], title="CropShield AI",
+    "card-cropshield": dict(label="FEATURED · SMART AGRICULTURE", label_col=lambda c: c["grn"], title="CropShield AI",
                             subtitle="Offline crop intelligence for farmers",
                             bullets=["TinyML crop-condition model with pump safety",
                                      "LoRa telemetry from low-power field nodes",
