@@ -91,6 +91,13 @@ struct Engineer {
 
 <br>
 
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rvigneshram21-glitch/rvigneshram21-glitch/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/rvigneshram21-glitch/rvigneshram21-glitch/output/github-snake.svg" width="100%" alt="Contribution graph animation">
+</picture>
+
 ## Let's connect
 
 <p align="center">
