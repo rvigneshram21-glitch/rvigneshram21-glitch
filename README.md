@@ -66,7 +66,7 @@ A portable, modular soil-intelligence system that gives farmers zone-wise soil r
 
 `VEGA ARIES V2 (RISC-V)` `NPK sensor` `RS485` `Modbus RTU` `Embedded C`
 
-### 🛗 AeroShaft: Elevator Predictive-Maintenance Prototype
+### 🛗 [AeroShaft: Elevator Predictive-Maintenance Prototype](https://github.com/rvigneshram21-glitch/aeroshaft)
 *Embedded AI · Industrial IoT*
 
 An ESP32-S3 condition-monitoring node that watches an elevator drive for early signs of wear and faults.
